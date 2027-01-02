@@ -1,12 +1,26 @@
-XLR8 — Personal AI Assistant
+XLR8 — Personal AI Assistant 🚀
 
 V1.0.0 Beta | Windows 11 | Python | Gemini Live
 
-A customised personal desktop AI assistant based on JARVIS-1121, which builds upon Mark-LVII by FatihMakes, with WhatsApp Desktop automation and Away Mode enhancements by AK.
+XLR8 is a customised personal desktop AI assistant based on JARVIS-1121, which builds upon Mark-LVII by FatihMakes, with WhatsApp Desktop automation and Away Mode enhancements by AK.
 
 XLR8 includes personalised assistant branding and startup messaging while retaining the original project's functionality and attribution.
 
-Features
+📸 Project Screenshots
+
+XLR8 Dashboard
+
+"XLR8 Dashboard" (screenshots/xlr8-dashboard.png)
+
+AI Communication
+
+"XLR8 Communication" (screenshots/xlr8-communication.png)
+
+Application Control
+
+"XLR8 Application Control" (screenshots/xlr8-app-control.png)
+
+✨ Features
 
 - Real-time AI voice interaction and futuristic desktop HUD.
 - Voice-controlled WhatsApp text messaging to saved contacts, explicit phone numbers or a configured self-chat.
@@ -16,28 +30,51 @@ Features
 - Return report with reply outcomes and an explicit Away Mode OFF control.
 - Guarded message sending, bounded input retries and long-message typing improvements.
 
-Requirements
+🛠️ Technologies Used
+
+- Python 3.12
+- Gemini Live
+- Windows 11
+- WhatsApp Desktop
+- Windows UI Accessibility
+- Python automation libraries
+
+⚙️ Requirements
 
 - Windows 11 with WhatsApp Desktop installed and signed in.
 - Python 3.12 recommended (development tested with Python 3.12).
 - Microphone, speakers, internet access and a Gemini API key for the Gemini Live engine.
 - Windows notification access permission for incoming notification monitoring.
 
-Installation (PowerShell)
+📥 Installation (PowerShell)
 
-Clone this repository, then run:
+1. Clone the repository
 
-git clone https://github.com/Arunkarthik25/REPLACE-WITH-YOUR-REPOSITORY.git
-cd REPLACE-WITH-YOUR-REPOSITORY
+git clone https://github.com/Arunkarthik25/XLR8-Personal-AI-Assistant-.git
+
+2. Open the project folder
+
+cd XLR8-Personal-AI-Assistant-
+
+3. Create a virtual environment
+
 py -3.12 -m venv .venv
+
+4. Run setup
+
 & .\.venv\Scripts\python.exe setup.py
+
+5. Start XLR8
+
 & .\.venv\Scripts\python.exe main.py
 
-Use your own API key in the application's setup/settings screen. Keep private configuration local. Enable Windows and WhatsApp notifications before enabling monitoring. Use the local self-chat configuration before trying self-message commands.
+Use your own API key in the application's setup/settings screen. Keep private configuration local.
 
-Use Python 3.12, not an untested newer interpreter. The Windows WhatsApp dependencies are included in requirements.txt. These installation steps are based on the development environment; a clean-clone installation of this beta still needs verification.
+Enable Windows and WhatsApp notifications before enabling monitoring. Use the local self-chat configuration before trying self-message commands.
 
-Example Voice Commands
+Note: Use Python 3.12, not an untested newer interpreter. The Windows WhatsApp dependencies are included in requirements.txt. These installation steps are based on the development environment; a clean-clone installation of this beta still needs verification.
+
+🎙️ Example Voice Commands
 
 Command| Purpose
 Send a WhatsApp message to [contact name] saying hello| Explicit text message
@@ -49,7 +86,7 @@ I'm back. Turn off Away Mode and give me a report| Stop automatic replies and re
 
 Use an unambiguous, saved private chat for initial tests. Do not use this beta for unattended critical messaging.
 
-Safety and Known Limitations
+🛡️ Safety and Known Limitations
 
 - Monitoring and Away Mode are opt-in. Away Mode uses a fixed template in this release, not generated AI replies.
 - The current template contains the developer's name (AK); customise it locally before personal use.
@@ -60,19 +97,30 @@ Safety and Known Limitations
 - Keep API keys, personal memory, session data, logs and backups out of Git. Review remote dashboard security before exposing it to a network; never expose the default local HTTP dashboard to the public internet.
 - Cloud AI requests are subject to the configured provider's data handling and usage terms.
 
-Development
+💻 Development
 
 The WhatsApp additions are primarily in "core/whatsapp_*.py" and "plugins/whatsapp_*.py", with related accessibility helpers and regression tests in "tests/".
 
-Planned future work: dedicated WhatsApp settings UI, further stability testing, contextual replies and additional integrations. These are not advertised as completed features.
+Planned Future Improvements
 
-Credits and Licensing
+- Dedicated WhatsApp settings UI.
+- Further stability testing.
+- Contextual replies.
+- Additional integrations.
+
+These are planned improvements, not completed features.
+
+👨‍💻 Credits and Licensing
 
 - Original project: FatihMakes / Mark-LVII, copyright (c) 2026 FatihMakes.
 - WhatsApp enhancements and integration: AK, copyright (c) 2026 for portions owned by AK.
 - XLR8 branding and personal customisations: Arun Karthik.
-- "LICENSE": Original CC BY-NC 4.0 terms. The combined upstream-derived application is not licensed for commercial use under those terms.
-- "LICENSE-AK-MIT": MIT License for independently authored portions AK owns and has the right to license.
-- "NOTICE.md": Attribution and scope of the licences. Third-party components remain subject to their own terms. See "THIRD_PARTY_NOTICES.md".
+- LICENSE: Original CC BY-NC 4.0 terms. The combined upstream-derived application is not licensed for commercial use under those terms.
+- LICENSE-AK-MIT: MIT License for independently authored portions AK owns and has the right to license.
+- NOTICE.md: Attribution and scope of the licences. Third-party components remain subject to their own terms. See "THIRD_PARTY_NOTICES.md".
 
 This is an independent modified distribution, not an official WhatsApp, Meta or Google product. A full third-party code and asset licence audit and security review are required before public release.
+
+---
+
+XLR8 — Your Personal AI Assistant. 🚀
